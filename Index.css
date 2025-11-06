@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('https://imagenes.elpais.com/resizer/v2/https%3A%2F%2Fep01.epimg.net%2Fcultura%2Fimagenes%2F2018%2F02%2F28%2Factualidad%2F1519832097_149422_1519901581_noticia_fotograma.jpg?auth=ed781a211c83090685527fbba6603f56e9ca8a09ec314eca2cb334fbb710f8c6&width=1200&height=675&smart=true');
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  text-align: center;
+}
+
+.container {
+  background-color: rgba(0, 0, 0, 0.75); /* Semi-transparente para mejor lectura */
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+h1 {
+  color: #ff4d4d;
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 250px;
+  height: auto;
+  border: 4px solid #fff;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.description p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.links {
+  margin-top: 30px;
+}
+
+.links a {
+  display: inline-block;
+  background-color: #ff4d4d;
+  color: white;
+  padding: 10px 20px;
+  margin: 10px;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.links a:hover {
+  background-color: #e03e3e;
+}
